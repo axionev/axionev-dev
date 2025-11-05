@@ -1,0 +1,25 @@
+import React, {useState} from "react";
+import CardHeader from "./CardHeader";
+import CardMain from "./CardMain";
+import CardFooter from "./CardFooter";
+
+
+const Card = ({ text }) => {
+    const[likes, setLikes] = useState(0)
+    return(
+        <div className="card" style={{width:'300px', height: '600px', backgroundColor: 'purple'}}>
+            <div className="card__header">
+                <CardHeader title={"My card"} subtitle={"This is my subtitle"} />
+            </div>
+            <div className="card_main">
+                <CardMain content={text}/>
+
+            </div>
+            <div className="card__footer">
+                <CardFooter />
+            </div>
+        </div>
+    )
+}
+
+export default Card

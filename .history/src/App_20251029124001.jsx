@@ -1,0 +1,43 @@
+import './App.css'
+// import Hello from './components/cas1/Hello'
+// import Car from './components/cas1/Car'
+// import Movie from './components/cas1/Movie'
+// import Practice from './components/cas1/Practice1'
+// import NewComponent from './components/cas1/New17'
+import Welcome from './components/cas2/Welcome'
+import Zdravo from './components/cas2/Zdravo'
+import Comments from './components/cas2/Comments'
+import Student from './components/cas2/Student'
+import FruitList from './components/cas2/FruitsList'
+
+const App = () => {
+  const ime = "Nick"
+  const godini = 29
+  const student = {
+    name1: "Tome",
+    lastName: "Trencev",
+    college: "Ukim"
+  }
+
+  const fruits = ["apple", "bananna", "cherry", "pear" ]
+
+
+  return (
+    <>
+      {/* <Hello/>
+      <Practice />
+      <Car />
+      <Movie />
+      <NewComponent /> */}
+      <Welcome name="Nick" lastName="Nevchev" age={29}/>
+      <Welcome name="Tome" lastName="Trenchev" age={32}/>
+      <Welcome name="Riste" lastName="Ristevski" age={32}/>
+      <Zdravo name="Nikola" lastName="Nevchev" age={29}/>
+      <Comments hasComment={true} multipleComments={true} />
+      <Student student={student} />
+      <FruitList listofFruits={fruits} />
+    </>
+  )
+}
+
+export default App

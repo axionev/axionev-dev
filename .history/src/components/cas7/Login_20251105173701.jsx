@@ -1,0 +1,49 @@
+import React, {useState, useEffect} from "react";
+import Button from "./Button";
+import Input from "./input";
+
+const Login = () => {
+    const {userName, setUserName} = useState("")
+    const{password, setPassword} = useState("") 
+    const {filedType, setFieldType} = useState("password")
+
+
+    const setToggle = () => {
+        setFieldType(filedType === "password" ? "text" : "password")
+    }
+
+    const handleSubmit = (event) => {
+event.preventDefault();
+alert(`Username: $userName}, Passwrod:${password}`)
+    }
+
+    return(
+        <div
+        style={{
+            maxWidth: "400px",
+            margin: "50px auto",
+            padding: "20px",
+            border: "1px solid #ccc",
+            borderRadius: "8px",
+            textAlign: 'center',
+        }}
+        >
+            <h2>Login Page</h2>
+            <form onSubmit={handleSubmit}></form>
+            <Input 
+            type={'text'}
+            placeholder="Enter Your Username"
+            value={userName}
+            onChange={(e)=> setUserName(e.target.value)}
+            />
+           <Input
+                    type={fieldType}
+                    placeholder="Enter your password"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                />
+            
+        </div>
+    )
+}
+export default Login;
